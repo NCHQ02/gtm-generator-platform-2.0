@@ -1,0 +1,5 @@
+{
+  "name": "GTM JSON Generator - Processing",
+  "description": "Convert Excel tracking plans into Google Tag Manager JSON files securely in your browser.",
+  "requestFramePermissions": []
+}
